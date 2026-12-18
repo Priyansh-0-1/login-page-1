@@ -33,7 +33,7 @@ python3 -m http.server
 
 Then visit `http://localhost:8000`.
 
-Note: the field icons use `<ion-icon>` elements, but the Ionicons script is not loaded in `index.html`, so the icons will not render until that script is added.
+The field icons are Ionicons, loaded from a CDN in `index.html`, so an internet connection is needed for them to render.
 
 ## Author
 
